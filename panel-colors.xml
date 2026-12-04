@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- الألوان الأصلية (مثال) -->
+    <color name="notification_card_bg_original">#E0E0E0</color> <!-- رمادي فاتح بـ opacity عالي -->
+    <color name="qs_panel_bg_original">#121212</color>     <!-- أسود بـ opacity عالي -->
+
+    <!-- الألوان الجديدة (الشفافة) اللي تخليك توصل للشكل المطلوب -->
+    
+    <!-- خلفية بطاقات الإشعارات (أزرق زجاجي شفاف جدًا) -->
+    <!-- غيرنا القيمة من E0 (غير شفاف) إلى 30 (شفاف جدًا) مع الاحتفاظ بلون التنت الأزرق -->
+    <color name="vip_glass_notification_card_bg">#3003459A</color>
+    
+    <!-- خلفية لوحة الإعدادات السريعة (أسود زجاجي شفاف) -->
+    <!-- غيرنا القيمة من 12 (غير شفاف تقريبًا) إلى 20 (شفاف جدًا) -->
+    <color name="vip_glass_qs_panel_bg">#20000000</color>
+    
+    <!-- لون فواصل البطاقات (خطوط رفيعة) -->
+    <color name="vip_glass_divider_color">#10FFFFFF</color>
+</resources>
